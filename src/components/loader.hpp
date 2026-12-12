@@ -81,7 +81,7 @@ namespace components
 #include "modules/_ggame.hpp"
 #include "modules/_map.hpp"
 #include "modules/_pmove.hpp"
-#include "modules/fps_independent_physics.hpp"
+#include "modules/_fps_independent_physics.hpp"
 #include "modules/_renderer.hpp"
 #include "modules/_ui.hpp"
 #include "modules/command.hpp"

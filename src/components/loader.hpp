@@ -12,7 +12,7 @@ namespace components
 		bool _ggame;
 		bool _map;
 		bool _pmove;
-        bool fps_independent_physics;
+        bool _fps_independent_physics;
 		bool _renderer;
 		bool _ui;
 		bool command;

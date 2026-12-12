@@ -20,6 +20,7 @@ namespace components
 		active._ggame = true;
 		active._map = true;
 		active._pmove = true;
+		active.fps_independent_physics = true;
 		active._renderer = true;
 		active._ui = true;
 		active.command = true;
@@ -63,6 +64,7 @@ namespace components
 		REGISTER_MODULE(_ggame);
 		REGISTER_MODULE(_map);
 		REGISTER_MODULE(_pmove);
+		REGISTER_MODULE(_fps_independent_physics);
 		REGISTER_MODULE(_renderer);
 		REGISTER_MODULE(_ui);
 		REGISTER_MODULE(command);

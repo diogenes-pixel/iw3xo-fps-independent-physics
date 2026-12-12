@@ -20,7 +20,7 @@ namespace components
 		active._ggame = true;
 		active._map = true;
 		active._pmove = true;
-		active.fps_independent_physics = true;
+		active._fps_independent_physics = true;
 		active._renderer = true;
 		active._ui = true;
 		active.command = true;

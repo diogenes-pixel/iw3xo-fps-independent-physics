@@ -12,6 +12,7 @@ namespace components
 		bool _ggame;
 		bool _map;
 		bool _pmove;
+        bool fps_independent_physics;
 		bool _renderer;
 		bool _ui;
 		bool command;
@@ -80,6 +81,7 @@ namespace components
 #include "modules/_ggame.hpp"
 #include "modules/_map.hpp"
 #include "modules/_pmove.hpp"
+#include "modules/fps_independent_physics.hpp"
 #include "modules/_renderer.hpp"
 #include "modules/_ui.hpp"
 #include "modules/command.hpp"
